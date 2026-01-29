@@ -1,0 +1,355 @@
+USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         1  0.0  0.0 169000 10672 ?        Ss   янв09   5:29 /sbin/init
+root         2  0.0  0.0      0     0 ?        S    янв09   0:01 [kthreadd]
+root         3  0.0  0.0      0     0 ?        I<   янв09   0:00 [rcu_gp]
+root         4  0.0  0.0      0     0 ?        I<   янв09   0:00 [rcu_par_gp]
+root         9  0.0  0.0      0     0 ?        I<   янв09   0:00 [mm_percpu_wq]
+root        10  0.0  0.0      0     0 ?        S    янв09   0:00 [rcu_tasks_rude_]
+root        11  0.0  0.0      0     0 ?        S    янв09   0:00 [rcu_tasks_trace]
+root        12  0.0  0.0      0     0 ?        S    янв09   1:50 [ksoftirqd/0]
+root        13  0.1  0.0      0     0 ?        I    янв09  19:59 [rcu_sched]
+root        14  0.0  0.0      0     0 ?        S    янв09   0:04 [migration/0]
+root        15  0.0  0.0      0     0 ?        S    янв09   0:00 [idle_inject/0]
+root        16  0.0  0.0      0     0 ?        S    янв09   0:00 [cpuhp/0]
+root        17  0.0  0.0      0     0 ?        S    янв09   0:00 [cpuhp/1]
+root        18  0.0  0.0      0     0 ?        S    янв09   0:00 [idle_inject/1]
+root        19  0.0  0.0      0     0 ?        S    янв09   0:04 [migration/1]
+root        20  0.0  0.0      0     0 ?        S    янв09   0:16 [ksoftirqd/1]
+root        22  0.0  0.0      0     0 ?        I<   янв09   0:00 [kworker/1:0H-events_highpri]
+root        23  0.0  0.0      0     0 ?        S    янв09   0:00 [cpuhp/2]
+root        24  0.0  0.0      0     0 ?        S    янв09   0:00 [idle_inject/2]
+root        25  0.0  0.0      0     0 ?        S    янв09   0:04 [migration/2]
+root        26  0.0  0.0      0     0 ?        S    янв09   0:11 [ksoftirqd/2]
+root        28  0.0  0.0      0     0 ?        I<   янв09   0:00 [kworker/2:0H-events_highpri]
+root        29  0.0  0.0      0     0 ?        S    янв09   0:00 [cpuhp/3]
+root        30  0.0  0.0      0     0 ?        S    янв09   0:00 [idle_inject/3]
+root        31  0.0  0.0      0     0 ?        S    янв09   0:04 [migration/3]
+root        32  0.0  0.0      0     0 ?        S    янв09   0:10 [ksoftirqd/3]
+root        34  0.0  0.0      0     0 ?        I<   янв09   0:00 [kworker/3:0H-events_highpri]
+root        35  0.0  0.0      0     0 ?        S    янв09   0:00 [cpuhp/4]
+root        36  0.0  0.0      0     0 ?        S    янв09   0:00 [idle_inject/4]
+root        37  0.0  0.0      0     0 ?        S    янв09   0:04 [migration/4]
+root        38  0.0  0.0      0     0 ?        S    янв09   0:08 [ksoftirqd/4]
+root        40  0.0  0.0      0     0 ?        I<   янв09   0:00 [kworker/4:0H-events_highpri]
+root        41  0.0  0.0      0     0 ?        S    янв09   0:00 [cpuhp/5]
+root        42  0.0  0.0      0     0 ?        S    янв09   0:00 [idle_inject/5]
+root        43  0.0  0.0      0     0 ?        S    янв09   0:04 [migration/5]
+root        44  0.2  0.0      0     0 ?        S    янв09  29:58 [ksoftirqd/5]
+root        46  0.0  0.0      0     0 ?        I<   янв09   0:00 [kworker/5:0H-kblockd]
+root        47  0.0  0.0      0     0 ?        S    янв09   0:00 [cpuhp/6]
+root        48  0.0  0.0      0     0 ?        S    янв09   0:00 [idle_inject/6]
+root        49  0.0  0.0      0     0 ?        S    янв09   0:04 [migration/6]
+root        50  0.0  0.0      0     0 ?        S    янв09   0:09 [ksoftirqd/6]
+root        52  0.0  0.0      0     0 ?        I<   янв09   0:00 [kworker/6:0H-events_highpri]
+root        53  0.0  0.0      0     0 ?        S    янв09   0:00 [cpuhp/7]
+root        54  0.0  0.0      0     0 ?        S    янв09   0:00 [idle_inject/7]
+root        55  0.0  0.0      0     0 ?        S    янв09   0:04 [migration/7]
+root        56  0.0  0.0      0     0 ?        S    янв09   1:27 [ksoftirqd/7]
+root        58  0.0  0.0      0     0 ?        I<   янв09   0:00 [kworker/7:0H-events_highpri]
+root        59  0.0  0.0      0     0 ?        S    янв09   0:00 [kdevtmpfs]
+root        60  0.0  0.0      0     0 ?        I<   янв09   0:00 [netns]
+root        61  0.0  0.0      0     0 ?        I<   янв09   0:00 [inet_frag_wq]
+root        62  0.0  0.0      0     0 ?        S    янв09   0:05 [kauditd]
+root        63  0.0  0.0      0     0 ?        S    янв09   0:01 [khungtaskd]
+root        64  0.0  0.0      0     0 ?        S    янв09   0:00 [oom_reaper]
+root        65  0.0  0.0      0     0 ?        I<   янв09   0:00 [writeback]
+root        66  0.0  0.0      0     0 ?        S    янв09   7:08 [kcompactd0]
+root        67  0.0  0.0      0     0 ?        SN   янв09   0:00 [ksmd]
+root        68  0.0  0.0      0     0 ?        SN   янв09   0:00 [khugepaged]
+root       115  0.0  0.0      0     0 ?        I<   янв09   0:00 [kintegrityd]
+root       116  0.0  0.0      0     0 ?        I<   янв09   0:00 [kblockd]
+root       117  0.0  0.0      0     0 ?        I<   янв09   0:00 [blkcg_punt_bio]
+root       118  0.0  0.0      0     0 ?        I<   янв09   0:00 [tpm_dev_wq]
+root       119  0.0  0.0      0     0 ?        I<   янв09   0:00 [ata_sff]
+root       120  0.0  0.0      0     0 ?        I<   янв09   0:00 [md]
+root       121  0.0  0.0      0     0 ?        I<   янв09   0:00 [edac-poller]
+root       122  0.0  0.0      0     0 ?        I<   янв09   0:00 [devfreq_wq]
+root       123  0.0  0.0      0     0 ?        S    янв09   0:00 [watchdogd]
+root       126  0.0  0.0      0     0 ?        I<   янв09   0:44 [kworker/0:1H-kblockd]
+root       127  0.0  0.0      0     0 ?        S    янв09   0:00 [ksgxd]
+root       129  0.0  0.0      0     0 ?        S    янв09   0:36 [kswapd0]
+root       130  0.0  0.0      0     0 ?        S    янв09   0:00 [ecryptfs-kthrea]
+root       132  0.0  0.0      0     0 ?        I<   янв09   0:00 [kthrotld]
+root       133  0.0  0.0      0     0 ?        S    янв09   0:00 [irq/123-pciehp]
+root       134  0.0  0.0      0     0 ?        S    янв09   0:00 [irq/127-pciehp]
+root       140  0.0  0.0      0     0 ?        I<   янв09   0:00 [acpi_thermal_pm]
+root       142  0.0  0.0      0     0 ?        I<   янв09   0:00 [vfio-irqfd-clea]
+root       144  0.0  0.0      0     0 ?        I<   янв09   0:00 [mld]
+root       145  0.0  0.0      0     0 ?        I<   янв09   0:46 [kworker/6:1H-events_highpri]
+root       146  0.0  0.0      0     0 ?        I<   янв09   0:00 [ipv6_addrconf]
+root       155  0.0  0.0      0     0 ?        I<   янв09   0:00 [kstrp]
+root       160  0.0  0.0      0     0 ?        I<   янв09   0:00 [zswap-shrink]
+root       166  0.0  0.0      0     0 ?        I<   янв09   0:00 [charger_manager]
+root       195  0.0  0.0      0     0 ?        I<   янв09   0:41 [kworker/3:1H-events_highpri]
+root       271  0.0  0.0      0     0 ?        I<   янв09   0:00 [nvme-wq]
+root       272  0.0  0.0      0     0 ?        I<   янв09   0:00 [nvme-reset-wq]
+root       273  0.0  0.0      0     0 ?        I<   янв09   0:00 [nvme-delete-wq]
+root       277  0.0  0.0      0     0 ?        S    янв09   0:00 [card0-crtc0]
+root       278  0.0  0.0      0     0 ?        S    янв09   0:00 [card0-crtc1]
+root       279  0.0  0.0      0     0 ?        S    янв09   0:00 [card0-crtc2]
+root       281  0.0  0.0      0     0 ?        I<   янв09   0:41 [kworker/4:1H-events_highpri]
+root       283  0.0  0.0      0     0 ?        I<   янв09   0:47 [kworker/7:1H-events_highpri]
+root       324  0.0  0.0      0     0 ?        S    янв09   1:36 [jbd2/nvme0n1p2-]
+root       325  0.0  0.0      0     0 ?        I<   янв09   0:00 [ext4-rsv-conver]
+root       335  0.0  0.0      0     0 ?        I<   янв09   0:42 [kworker/2:1H-events_highpri]
+root       351  0.0  0.0      0     0 ?        I<   янв09   0:39 [kworker/5:1H-events_highpri]
+root       371  0.0  0.0      0     0 ?        I<   янв09   0:36 [kworker/1:1H-events_highpri]
+root       373  0.0  0.2  83432 41964 ?        Ss   янв09   6:55 /lib/systemd/systemd-journald
+root       394  0.0  0.0      0     0 ?        S    янв09   0:00 [card2-crtc0]
+root       395  0.0  0.0      0     0 ?        S    янв09   0:00 [card3-crtc0]
+root       396  0.0  0.0      0     0 ?        S    янв09   0:00 [card4-crtc0]
+root       397  0.0  0.0      0     0 ?        S    янв09   0:00 [card5-crtc0]
+root       398  0.0  0.0      0     0 ?        I<   янв09   0:00 [usbip_event]
+root       401  0.0  0.0  23532  6268 ?        Ss   янв09   0:02 /lib/systemd/systemd-udevd
+root       499  0.0  0.0      0     0 ?        I<   янв09   0:00 [ktpacpid]
+root       503  0.0  0.0      0     0 ?        S    янв09   0:00 [irq/160-mei_me]
+root       508  0.0  0.0      0     0 ?        I<   янв09   0:00 [cfg80211]
+root       511  0.0  0.0      0     0 ?        S    янв09   1:30 [irq/161-iwlwifi]
+root       512  0.0  0.0      0     0 ?        S    янв09   0:00 [irq/162-iwlwifi]
+root       513  0.0  0.0      0     0 ?        S    янв09   0:00 [irq/163-iwlwifi]
+root       514  0.0  0.0      0     0 ?        S    янв09   0:00 [irq/164-iwlwifi]
+root       515  0.0  0.0      0     0 ?        S    янв09   0:00 [irq/165-iwlwifi]
+root       516  0.0  0.0      0     0 ?        S    янв09   0:00 [irq/166-iwlwifi]
+root       517  0.0  0.0      0     0 ?        S    янв09   0:00 [irq/167-iwlwifi]
+root       518  0.0  0.0      0     0 ?        S    янв09   0:00 [irq/168-iwlwifi]
+root       519  0.0  0.0      0     0 ?        S    янв09   0:00 [irq/169-iwlwifi]
+root       520  0.0  0.0      0     0 ?        S    янв09   0:00 [irq/170-iwlwifi]
+root       531  0.0  0.0      0     0 ?        I<   янв09   0:00 [cryptd]
+root       553  0.0  0.0      0     0 ?        I<   янв09   0:00 [USBC000:00-con0]
+root       580  0.0  0.0      0     0 ?        I<   янв09   0:00 [rmi4-poller]
+root       585  0.0  0.0      0     0 ?        S    янв09   0:00 [irq/179-AudioDS]
+root       591  0.0  0.0      0     0 ?        S    янв09   0:00 [irq/171-rmi4_sm]
+root       619  0.0  0.0  11380  1420 ?        S<sl янв09   0:10 /sbin/auditd
+root       645  0.0  0.0      0     0 ?        S    янв09   0:00 [audit_prune_tre]
+root       670  0.0  0.0  55996 10716 ?        Ss   00:00   0:01 /usr/sbin/cupsd -l
+root       694  0.0  0.0      0     0 ?        I<   янв09   0:00 [USBC000:00-con0]
+root       710  0.5  0.0      0     0 ?        I    16:12   0:06 [kworker/5:1-events]
+root       711  0.0  0.0  15492  6336 ?        SNs  янв09   0:00 /usr/sbin/alsactl -E HOME=/run/alsa -s -n 19 -c rdaemon
+avahi      739  0.0  0.0  19848  4136 ?        Ss   янв09   0:03 avahi-daemon: running [ru00nbkitm00005.local]
+root       740  0.0  0.0  42052 10220 ?        Ss   янв09   0:05 /usr/sbin/sssd -i --logger=files
+avahi      745  0.0  0.0  19720   428 ?        S    янв09   0:00 avahi-daemon: chroot helper
+message+   747  0.0  0.0  30812  6764 ?        Ss   янв09  11:38 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root       752  0.0  0.0  16904  7844 ?        Ss   янв09   3:08 /sbin/wpa_supplicant -u -s -O /run/wpa_supplicant
+root       753  0.1  0.1 876580 16672 ?        Ssl  янв09  15:10 /usr/sbin/NetworkManager --no-daemon
+root       754  0.0  0.0 389224  9900 ?        Ssl  янв09   0:01 /usr/lib/udisks2/udisksd
+root       790  0.0  0.1 110064 22824 ?        S    янв09   1:57 /usr/lib/x86_64-linux-gnu/sssd/sssd_be --domain stihlru.ru --uid 0 --gid 0 --logger=files
+root       809  0.0  0.0 315432  7376 ?        Ssl  янв09   0:00 /usr/sbin/ModemManager
+root       821  0.0  0.0  14252  6680 ?        Ss   янв09   0:00 /usr/libexec/bluetooth/bluetoothd
+root       851  0.0  0.1  32936 17348 ?        Ss   янв09   2:41 /usr/bin/python3 /opt/rbta/aldpro/mgr/manage.py
+root       857  0.0  0.0  16832  3692 ?        Ss   янв09   0:00 /usr/sbin/xrdp-sesman --nodaemon
+root       864  0.0  0.0  58104 15460 ?        Ss   янв09   0:00 /usr/bin/python3 /usr/bin/salt-minion
+root       890  0.0  0.0  16912  6400 ?        Ss   янв09   0:00 /usr/sbin/certmonger -S -p /var/run/certmonger.pid -n -d2
+root       891  0.0  0.0  39236 10776 ?        S    янв09   0:11 /usr/lib/x86_64-linux-gnu/sssd/sssd_ifp --uid 0 --gid 0 --logger=files
+root       892  0.0  0.0  69832 12644 ?        S    янв09   0:11 /usr/lib/x86_64-linux-gnu/sssd/sssd_pac --uid 0 --gid 0 --logger=files
+_chrony    896  0.0  0.0  13172  2428 ?        S    янв09   0:00 /usr/sbin/chronyd -F -1
+root       899  0.0  0.0  44000  5664 ?        Ss   янв09   0:00 /usr/sbin/oddjobd -n -p /var/run/oddjobd.pid -t 300
+_chrony    901  0.0  0.0   4980  2048 ?        S    янв09   0:00 /usr/sbin/chronyd -F -1
+root       916  0.0  0.0  15920  6800 ?        Ss   янв09   0:00 /usr/sbin/sshd -D
+xrdp       935  0.0  0.0  15508  4576 ?        Ss   янв09   0:00 /usr/sbin/xrdp --nodaemon
+root       954  0.0  0.0 266196 10688 ?        Ssl  янв09   0:01 /usr/lib/policykit-1/polkitd --no-debug
+root       993  0.0  0.0   6660  2892 ?        Ss   янв09   0:02 /usr/sbin/cron -f
+root       996  0.0  0.0  26756  7652 ?        Ss   янв09  11:25 /lib/systemd/systemd-logind
+root      1014  0.0  0.0   2360  1388 ?        Ss   янв09   0:00 /usr/bin/fly-getexe
+root      1050  0.0  0.0  15424  5288 ?        Ss   янв09   0:00 /usr/bin/fly-dm vt7
+root      1103  0.7  0.5 1163524 83392 ?       Sl   янв09  86:47 /usr/bin/python3 /usr/bin/salt-minion
+root      1110  0.0  0.0   5808  1776 tty1     Ss+  янв09   0:00 /sbin/agetty -o -p -- \u --noclear tty1 linux
+root      1113  0.0  0.1  58644 16096 ?        Ss   янв09   1:07 /usr/lib/x86_64-linux-gnu/sssd/sssd_nss --logger=files --socket-activated
+fly-dm    1127  3.1  2.4 1485424 394672 tty7   Rsl+ янв09 371:52 /usr/lib/xorg/Xorg -br -novtswitch -quiet -keeptty :0 vt7 -logfile /var/log/fly-dm/Xorg.%s.log -seat seat0 -auth /var/run/xauth/A:0-aisgNa
+root      1150  0.0  0.1 114404 17940 ?        Ssl  янв09   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+fly-dm    1154  0.0  0.0  19132  8848 ?        Ss   янв09   0:00 /lib/systemd/systemd --user
+fly-dm    1155  0.0  0.0  72848  3000 ?        S    янв09   0:00 (sd-pam)
+root      1188  0.0  0.0   2276   608 tty7     S+   янв09   0:00 /usr/lib/xserver-xorg-video-intel/xf86-video-intel-backlight-helper intel_backlight
+zruknauf  1205  0.5  1.1 1186637760 192068 ?   Sl   16:16   0:04 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3642 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=711376587642 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf  1226  1.6  3.6 6057740 583368 ?      Rsl  янв09 192:59 /opt/samoware/Samoware
+root      1240  0.0  0.0  85920 10932 ?        SL   янв09   0:00 -:0
+astra-o+  1266  0.0  0.0 229280 10252 ?        Ssl  янв09   0:00 /usr/bin/astra-orientation
+root      1269  0.0  0.0 249856  8816 ?        Ssl  янв09   0:39 /usr/lib/upower/upowerd
+root      1427  0.0  0.0  83584  4848 ?        Sl   янв09   7:08 /sbin/dhclient -d -q -sf /usr/lib/NetworkManager/nm-dhcp-helper -pf /run/dhclient-eth0.pid -lf /var/lib/NetworkManager/dhclient-2d25889b-f34e-4060-abbb-d872f4e2d921-eth0.lease -cf /var/lib/NetworkManager/dhclient-eth0.conf eth0
+zruknauf  1466  0.7  1.2 1186637824 194052 ?   Sl   16:16   0:06 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3659 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=711389602777 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf  1522  0.4  1.0 1186630884 163036 ?   Sl   16:17   0:03 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3660 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=711431681250 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+root      1681  0.0  0.0  18104  4376 ?        S    янв09   0:00 /opt/cprongate/ngatetun -D
+root      1828  0.0  0.0      0     0 ?        I    16:19   0:00 [kworker/3:2-cgroup_destroy]
+root      1918  0.0  0.0      0     0 ?        I    16:20   0:00 [kworker/1:0-events]
+root      2033  0.0  0.0      0     0 ?        I    16:21   0:00 [kworker/4:1-cgroup_destroy]
+root      2120  0.0  0.0      0     0 ?        I    16:22   0:00 [kworker/2:0-events]
+root      2129  0.2  0.0      0     0 ?        I    16:23   0:01 [kworker/u16:0-events_power_efficient]
+root      2332  0.8  0.0      0     0 ?        I    16:23   0:03 [kworker/5:2-events]
+root      2405  0.0  0.0      0     0 ?        I    16:24   0:00 [kworker/6:0-events]
+root      2486  0.0  0.0      0     0 ?        I    16:25   0:00 [kworker/7:1-events]
+root      2688  0.0  0.0      0     0 ?        I    16:27   0:00 [kworker/4:0-events]
+zruknauf  2781  0.0  0.4 1186576952 67588 ?    Sl   16:28   0:00 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3669 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=712107643416 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+root      2832  0.0  0.0      0     0 ?        I    16:28   0:00 [kworker/3:0-mm_percpu_wq]
+root      2849  0.0  0.0      0     0 ?        I<   16:29   0:00 [kworker/u17:1]
+root      2927  0.0  0.0      0     0 ?        I    16:29   0:00 [kworker/1:1-events]
+root      2929  0.0  0.0      0     0 ?        I    16:29   0:00 [kworker/2:2-events]
+zruknauf  2949  2.4  0.8 1188264656 139832 ?   Sl   16:30   0:01 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --extension-process --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3670 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=712200031233 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zabbix    3024  0.0  0.0  16644  6704 ?        Ss   16:31   0:00 /usr/sbin/zabbix_agentd --foreground
+zabbix    3025  0.0  0.0  16644  3272 ?        S    16:31   0:00 /usr/sbin/zabbix_agentd: collector [idle 1 sec]
+zabbix    3026  0.0  0.0  16644   864 ?        S    16:31   0:00 /usr/sbin/zabbix_agentd: listener #1 [waiting for connection]
+zabbix    3027  0.0  0.0  16644   864 ?        S    16:31   0:00 /usr/sbin/zabbix_agentd: listener #2 [waiting for connection]
+zabbix    3028  0.0  0.0  16644   864 ?        S    16:31   0:00 /usr/sbin/zabbix_agentd: listener #3 [waiting for connection]
+zruknauf  3043  0.0  0.0  18156 11636 ?        S    16:31   0:00 /home/zruknauf/PycharmProjects/python_advanced/.venv/bin/python /home/zruknauf/PycharmProjects/python_advanced/module_02_linux/homework/hw1/get_summary_rss.py
+zruknauf  3044  0.0  0.0  20204  4024 ?        R    16:31   0:00 ps aux
+zruknauf  3272  0.2  0.9 1186644568 148880 ?   Sl   12:41   0:27 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3380 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=698482830424 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf  3474  1.6  1.2 1186705544 192632 ?   Sl   12:42   3:45 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3390 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=698532549521 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf  3753  0.0  0.0 522600  7788 ?        Ssl  янв13   0:08 /usr/bin/sshfs zrux1knauf@rf00srvdbc001r1:/ /run/user/878200015/fly-fm-vfs/sftp/zrux1knauf@rf00srvdbc001r1 -o reconnect,ServerAliveInterval=15,ServerAliveCountMax=3,NumberOfPasswordPrompts=1,big_writes,disable_hardlink
+zruknauf  4110  0.0  1.3 1188322220 211304 ?   Sl   янв16   0:20 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=2230 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=631085767773 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+root      4491  0.0  0.0   2276   740 ?        S    янв09   0:00 bpfilter_umh
+root      4494  0.0  0.0      0     0 ?        I<   янв09   0:00 [cifsiod]
+root      4495  0.0  0.0      0     0 ?        I<   янв09   0:00 [smb3decryptd]
+root      4496  0.0  0.0      0     0 ?        I<   янв09   0:00 [cifsfileinfoput]
+root      4497  0.0  0.0      0     0 ?        I<   янв09   0:00 [cifsoplockd]
+root      4498  0.0  0.0      0     0 ?        I<   янв09   0:00 [deferredclose]
+root      4502  0.0  0.0      0     0 ?        S    янв09   0:09 [cifsd]
+zruknauf  4599  0.0  0.0  19132  7720 ?        Ss   янв09   0:00 /lib/systemd/systemd --user
+zruknauf  4617  0.0  0.0 229352  2904 ?        S    янв09   0:00 (sd-pam)
+zruknauf  4642  0.0  0.0 236972  5192 ?        SLl  янв09   0:01 /usr/bin/gnome-keyring-daemon --daemonize --login
+zruknauf  4645  0.4  0.4 136008 71648 ?        Ss   янв09  52:38 fly-wm
+zruknauf  4680  0.0  0.0  23992  7080 pts/0    S+   янв15   0:00 ssh zrux1knauf@rf00srvdbc001r1
+zruknauf  4681  0.0  0.0  16352  6076 pts/0    S+   янв15   0:00 /usr/bin/sss_ssh_knownhostsproxy -p 22 rf00srvdbc001r1
+zruknauf  4717  0.0  0.0  18440  1628 ?        S    янв09   0:00 /usr/bin/dbus-launch --exit-with-session --sh-syntax
+zruknauf  4718  0.8  0.0  33260  8212 ?        Ss   янв09 101:35 /usr/bin/dbus-daemon --syslog --fork --print-pid 6 --print-address 8 --session
+zruknauf  4741  0.0  0.1 228204 17128 ?        Sl   янв09   0:21 /usr/bin/kglobalaccel5
+zruknauf  4750  0.0  0.0   8452  1120 ?        Ss   янв09   0:05 /usr/bin/ssh-agent fly-wm
+zruknauf  4868  0.0  0.2 268747576 33716 ?     SNsl янв09   0:22 /usr/lib/x86_64-linux-gnu/libexec/baloo_file
+zruknauf  4869  0.0  0.2 429716 38956 ?        Ssl  янв09   0:22 /usr/lib/x86_64-linux-gnu/libexec/polkit-kde-authentication-agent-1
+zruknauf  4870  0.0  0.1 494860 31588 ?        Ssl  янв09   0:37 /usr/lib/x86_64-linux-gnu/libexec/org_kde_powerdevil
+zruknauf  4871  0.0  0.1 275868 28100 ?        Ssl  янв09   0:22 fly-brightness
+zruknauf  4872  0.0  0.0 304280  5140 ?        Ssl  янв09   0:00 /usr/lib/at-spi2-core/at-spi-bus-launcher --launch-immediately
+zruknauf  4873  0.0  0.1 284084 29868 ?        Ssl  янв09   8:36 qbat
+zruknauf  4874  0.0  0.0 233532  3480 ?        Ssl  янв09   0:00 /usr/lib/geoclue-2.0/demos/agent
+zruknauf  4876  0.0  0.5 2221312 85456 ?       Ssl  янв09   0:25 fly-search-panel --hidden
+zruknauf  4877  0.0  0.1 265800 25916 ?        Ssl  янв09   0:21 kscreend
+zruknauf  4881  0.0  0.2 795712 43548 ?        Ssl  янв09   7:16 nm-applet
+zruknauf  4889  0.0  0.2 490328 37504 ?        Ssl  янв09   0:04 /usr/bin/python3 /usr/bin/blueman-applet
+zruknauf  4891  0.0  0.0  29040  4568 ?        S    янв09   0:07 /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 3
+zruknauf  4894  0.0  0.0 147528 10980 ?        Ssl  янв09   0:59 /usr/bin/fly-cups-watch
+zruknauf  4898  0.0  0.2 283308 43324 ?        Ssl  янв09   0:21 fly-notify-osd-service
+zruknauf  4901  0.0  0.0 150404  9764 ?        Ssl  янв09   0:00 astra-event-watcher
+zruknauf  4902  0.0  0.1 349528 31828 ?        Ssl  янв09   0:23 /usr/bin/fly-reflex-service
+zruknauf  4905  0.0  0.2 633480 45224 ?        Ssl  янв09   1:03 kmix --keepvisibility
+zruknauf  4907  0.4  2.4 6190252 396792 ?      SLsl янв09  56:32 ./jetbrains-toolbox --minimize
+zruknauf  4923  0.0  0.0  12040  2288 ?        Ssl  янв09   0:03 /home/zruknauf/.local/share/JetBrains/Toolbox/bin/jetbrains-toolbox --minimize
+zruknauf  4951  2.7  0.1 2990480 17724 ?       Sl   янв09 329:08 /usr/bin/pulseaudio --start --log-target=syslog
+zruknauf  4961  0.0  0.0 226860 11984 ?        Sl   янв09   0:21 /usr/lib/x86_64-linux-gnu/libexec/kf5/kscreen_backend_launcher
+zruknauf  4990  0.0  0.0 161504  4924 ?        Sl   янв09   0:42 /usr/lib/at-spi2-core/at-spi2-registryd --use-gnome-session
+zruknauf  4998  0.0  0.0 236628  5716 ?        Sl   янв09   0:00 /usr/lib/gvfs/gvfsd
+zruknauf  5027  0.0  0.1 278964 31116 ?        Sl   янв09   0:22 /usr/bin/qtnotifydaemon
+root      5081  0.0  0.0      0     0 ?        S<   янв09   0:00 [krfcommd]
+zruknauf  5123  0.0  0.0 236520  5244 ?        Sl   янв09   0:00 /usr/bin/gnome-keyring-daemon --start --foreground --components=secrets
+root      5348  0.0  0.0  30368 12868 ?        Ss   янв09   0:20 /usr/lib/x86_64-linux-gnu/sssd/sssd_sudo --socket-activated
+zruknauf  5641  0.0  0.8 42486588 138572 ?     Sl   13:00   0:09 /opt/yandex/browser/yandex_browser --type=renderer --user-id=f2a85c41-60a2-4ffd-9534-66f4e853ecf2 --brand-id=yandex --partner-id=astra-os --enable-crashpad --crashpad-handler-pid=6163 --enable-crash-reporter=e3174112-ea3c-41b5-829c-d8b8ddfeef17,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --display-capture-permissions-policy-allowed --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=72 --launch-time-ticks=699580008777 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,13926903880690957570,3440278612042883123,131072 --enable-features=EnableUpdatePolicy --disable-features=Education,FastSignup,WebGalleryRotation,WelcomeExperiments
+zruknauf  6147  0.6  1.3 34084468 223260 ?     Sl   янв15  19:38 /opt/yandex/browser/yandex_browser --enable-crashpad
+zruknauf  6153  0.0  0.0  12776  1544 ?        S    янв15   0:00 cat
+zruknauf  6154  0.0  0.0  12776  1612 ?        S    янв15   0:01 cat
+zruknauf  6163  0.0  0.0 33601760 10608 ?      Sl   янв15   0:00 /opt/yandex/browser/chrome_crashpad_handler --monitor-self --monitor-self-annotation=ptype=crashpad-handler --database=/home/zruknauf/.config/yandex-browser/Crash Reports --metrics-dir=/home/zruknauf/.config/yandex-browser --url=https://crash-reports.browser.yandex.net/submit --annotation=channel=stable --annotation=lsb-release=Astra Linux --annotation=plat=Linux --annotation=prod=Yandex_Linux --annotation=ver=22.7.3.851 --initial-client-fd=5 --shared-client-connection
+zruknauf  6165  0.0  0.0 33573356 3524 ?       Sl   янв15   0:00 /opt/yandex/browser/chrome_crashpad_handler --no-periodic-tasks --monitor-self-annotation=ptype=crashpad-handler --database=/home/zruknauf/.config/yandex-browser/Crash Reports --url=https://crash-reports.browser.yandex.net/submit --annotation=channel=stable --annotation=lsb-release=Astra Linux --annotation=plat=Linux --annotation=prod=Yandex_Linux --annotation=ver=22.7.3.851 --initial-client-fd=4 --shared-client-connection
+zruknauf  6178  0.0  0.3 33831752 56916 ?      S    янв15   0:00 /opt/yandex/browser/yandex_browser --type=zygote --no-zygote-sandbox --user-id=f2a85c41-60a2-4ffd-9534-66f4e853ecf2 --brand-id=yandex --enable-crashpad --crashpad-handler-pid=6163 --enable-crash-reporter=e3174112-ea3c-41b5-829c-d8b8ddfeef17,stable --change-stack-guard-on-fork=enable --enable-crashpad
+zruknauf  6179  0.0  0.3 33831740 57496 ?      S    янв15   0:00 /opt/yandex/browser/yandex_browser --type=zygote --user-id=f2a85c41-60a2-4ffd-9534-66f4e853ecf2 --brand-id=yandex --enable-crashpad --crashpad-handler-pid=6163 --enable-crash-reporter=e3174112-ea3c-41b5-829c-d8b8ddfeef17,stable --change-stack-guard-on-fork=enable --enable-crashpad
+zruknauf  6184  0.0  0.0 33568480 4492 ?       S    янв15   0:00 /opt/yandex/browser/nacl_helper
+zruknauf  6187  0.0  0.1 33831760 16176 ?      S    янв15   0:00 /opt/yandex/browser/yandex_browser --type=zygote --user-id=f2a85c41-60a2-4ffd-9534-66f4e853ecf2 --brand-id=yandex --enable-crashpad --crashpad-handler-pid=6163 --enable-crash-reporter=e3174112-ea3c-41b5-829c-d8b8ddfeef17,stable --change-stack-guard-on-fork=enable --enable-crashpad
+zruknauf  6248 12.7  1.1 34307104 178284 ?     Rl   янв15 378:30 /opt/yandex/browser/yandex_browser --type=gpu-process --user-id=f2a85c41-60a2-4ffd-9534-66f4e853ecf2 --brand-id=yandex --partner-id=astra-os --enable-crashpad --crashpad-handler-pid=6163 --enable-crash-reporter=e3174112-ea3c-41b5-829c-d8b8ddfeef17,stable --change-stack-guard-on-fork=enable --gpu-preferences=WAAAAAAAAAAgAAAIAAAAAAAAAAAAAAAAAABgAAAAAAA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAIAAAAAAAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --shared-files --field-trial-handle=0,i,13926903880690957570,3440278612042883123,131072 --enable-features=EnableUpdatePolicy --disable-features=Education,FastSignup,WebGalleryRotation,WelcomeExperiments
+zruknauf  6253  0.0  0.2 33881336 33296 ?      Sl   янв15   0:19 /opt/yandex/browser/yandex_browser --type=utility --utility-sub-type=storage.mojom.StorageService --lang=ru --service-sandbox-type=utility --user-id=f2a85c41-60a2-4ffd-9534-66f4e853ecf2 --brand-id=yandex --partner-id=astra-os --enable-crashpad --crashpad-handler-pid=6163 --enable-crash-reporter=e3174112-ea3c-41b5-829c-d8b8ddfeef17,stable --change-stack-guard-on-fork=enable --process-name=Storage Service --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,13926903880690957570,3440278612042883123,131072 --enable-features=EnableUpdatePolicy --disable-features=Education,FastSignup,WebGalleryRotation,WelcomeExperiments
+zruknauf  6301  0.0  0.5 42477232 86148 ?      Sl   янв15   0:03 /opt/yandex/browser/yandex_browser --type=renderer --user-id=f2a85c41-60a2-4ffd-9534-66f4e853ecf2 --brand-id=yandex --partner-id=astra-os --enable-crashpad --crashpad-handler-pid=6163 --enable-crash-reporter=e3174112-ea3c-41b5-829c-d8b8ddfeef17,stable --extension-process --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --display-capture-permissions-policy-allowed --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=5 --launch-time-ticks=534679098944 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,13926903880690957570,3440278612042883123,131072 --enable-features=EnableUpdatePolicy --disable-features=Education,FastSignup,WebGalleryRotation,WelcomeExperiments
+zruknauf  6332  0.0  0.7 42499656 124564 ?     Sl   янв15   0:15 /opt/yandex/browser/yandex_browser --type=renderer --user-id=f2a85c41-60a2-4ffd-9534-66f4e853ecf2 --brand-id=yandex --partner-id=astra-os --enable-crashpad --crashpad-handler-pid=6163 --enable-crash-reporter=e3174112-ea3c-41b5-829c-d8b8ddfeef17,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --display-capture-permissions-policy-allowed --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=11 --launch-time-ticks=534679339732 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,13926903880690957570,3440278612042883123,131072 --enable-features=EnableUpdatePolicy --disable-features=Education,FastSignup,WebGalleryRotation,WelcomeExperiments
+zruknauf  6333  0.0  0.7 42486756 117268 ?     Sl   янв15   0:08 /opt/yandex/browser/yandex_browser --type=renderer --user-id=f2a85c41-60a2-4ffd-9534-66f4e853ecf2 --brand-id=yandex --partner-id=astra-os --enable-crashpad --crashpad-handler-pid=6163 --enable-crash-reporter=e3174112-ea3c-41b5-829c-d8b8ddfeef17,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --display-capture-permissions-policy-allowed --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=12 --launch-time-ticks=534679344331 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,13926903880690957570,3440278612042883123,131072 --enable-features=EnableUpdatePolicy --disable-features=Education,FastSignup,WebGalleryRotation,WelcomeExperiments
+zruknauf  6359  0.0  0.9 42490576 150928 ?     Sl   янв15   2:15 /opt/yandex/browser/yandex_browser --type=renderer --user-id=f2a85c41-60a2-4ffd-9534-66f4e853ecf2 --brand-id=yandex --partner-id=astra-os --enable-crashpad --crashpad-handler-pid=6163 --enable-crash-reporter=e3174112-ea3c-41b5-829c-d8b8ddfeef17,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --display-capture-permissions-policy-allowed --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=9 --launch-time-ticks=534679466101 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,13926903880690957570,3440278612042883123,131072 --enable-features=EnableUpdatePolicy --disable-features=Education,FastSignup,WebGalleryRotation,WelcomeExperiments
+zruknauf  6568  0.0  1.1 1186637756 184432 ?   Sl   янв16   0:15 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=2268 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=632440469927 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf  6576  0.0  0.4 34171520 65580 ?      Sl   янв15   1:47 /opt/yandex/browser/yandex_browser --type=utility --utility-sub-type=audio.mojom.AudioService --lang=ru --service-sandbox-type=none --user-id=f2a85c41-60a2-4ffd-9534-66f4e853ecf2 --brand-id=yandex --partner-id=astra-os --enable-crashpad --crashpad-handler-pid=6163 --enable-crash-reporter=e3174112-ea3c-41b5-829c-d8b8ddfeef17,stable --change-stack-guard-on-fork=enable --process-name=Audio Service --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,13926903880690957570,3440278612042883123,131072 --enable-features=EnableUpdatePolicy --disable-features=Education,FastSignup,WebGalleryRotation,WelcomeExperiments --enable-crashpad
+zruknauf  6601  0.0  1.0 1188299000 173512 ?   Sl   янв16   0:16 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=2270 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=632442256445 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf  6651  0.0  0.9 1186634728 149628 ?   Sl   янв16   0:12 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=2274 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=632455490882 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+root      6812  0.0  0.0 125372  7124 ?        Sl   янв09   0:00 /usr/bin/fly-smb-watcher
+zruknauf  6815  0.0  0.2 372732 35016 ?        Sl   янв09   0:32 /usr/bin/fly-vfs-service
+zruknauf  6836  2.8  0.0 613568 11412 ?        Sl   янв09 333:31 /usr/libexec/xdg-desktop-portal
+zruknauf  6842  0.0  0.0 809640  5660 ?        Sl   янв09   0:01 /usr/libexec/xdg-document-portal
+zruknauf  6846  0.0  0.0 235432  4828 ?        Sl   янв09   0:00 /usr/libexec/xdg-permission-store
+root      6851  0.0  0.0  11668  1756 ?        Ss   янв09   0:00 fusermount -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/878200015/doc
+zruknauf  6858  0.0  0.4 809668 78656 ?        Sl   янв09   0:32 /usr/lib/x86_64-linux-gnu/libexec/xdg-desktop-portal-kde
+zruknauf  6874 13.1  0.3 594996 56724 ?        Ssl  13:06  26:53 pavucontrol
+zruknauf  7018 10.4 24.8 8985056 3971512 ?     SLl  янв16 138:47 /home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/bin/pycharm
+zruknauf  7094  0.0  0.0   4092  2092 ?        S    янв16   0:08 /home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/bin/fsnotifier
+zruknauf  7178  0.3  0.2 260944 32252 ?        Sl   янв16   4:20 /home/zruknauf/PycharmProjects/sftp_test/.venv/bin/python /home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/plugins/python-ce/helpers/pydev/pydevconsole.py --mode=client --host=127.0.0.1 --port=44587
+zruknauf  7467 80.5  2.4 42572052 389468 ?     Sl   13:12 160:11 /opt/yandex/browser/yandex_browser --type=renderer --user-id=f2a85c41-60a2-4ffd-9534-66f4e853ecf2 --brand-id=yandex --partner-id=astra-os --enable-crashpad --crashpad-handler-pid=6163 --enable-crash-reporter=e3174112-ea3c-41b5-829c-d8b8ddfeef17,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --display-capture-permissions-policy-allowed --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=7 --launch-time-ticks=700319668339 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,13926903880690957570,3440278612042883123,131072 --enable-features=EnableUpdatePolicy --disable-features=Education,FastSignup,WebGalleryRotation,WelcomeExperiments
+zruknauf  7508  0.0  0.0      0     0 ?        Z    янв16   0:00 [ls] <defunct>
+zruknauf  7517  0.2  1.8 42500948 290012 ?     Sl   янв15   7:47 /opt/yandex/browser/yandex_browser --type=renderer --user-id=f2a85c41-60a2-4ffd-9534-66f4e853ecf2 --brand-id=yandex --partner-id=astra-os --enable-crashpad --crashpad-handler-pid=6163 --enable-crash-reporter=e3174112-ea3c-41b5-829c-d8b8ddfeef17,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --display-capture-permissions-policy-allowed --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=8 --launch-time-ticks=535287049538 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,13926903880690957570,3440278612042883123,131072 --enable-features=EnableUpdatePolicy --disable-features=Education,FastSignup,WebGalleryRotation,WelcomeExperiments
+zruknauf  9080  0.0  0.0  16224  4016 pts/2    Ss+  13:22   0:00 /bin/bash
+zruknauf  9332  3.9  2.6 34487860 431568 ?     Ssl  янв14 169:47 /opt/google/chrome/chrome
+zruknauf  9336  0.0  0.0   5400   736 ?        S    янв14   0:00 cat
+zruknauf  9337  0.0  0.0   5400   740 ?        S    янв14   0:00 cat
+zruknauf  9339  0.0  0.0 33576092 3180 ?       Sl   янв14   0:00 /opt/google/chrome/chrome_crashpad_handler --monitor-self --monitor-self-annotation=ptype=crashpad-handler --database=/home/zruknauf/.config/google-chrome/Crash Reports --url=https://clients2.google.com/cr/report --annotation=channel= --annotation=lsb-release=Astra Linux --annotation=plat=Linux --annotation=prod=Chrome_Linux --annotation=ver=125.0.6422.112 --initial-client-fd=5 --shared-client-connection
+zruknauf  9341  0.0  0.0 33567880 2940 ?       Sl   янв14   0:00 /opt/google/chrome/chrome_crashpad_handler --no-periodic-tasks --monitor-self-annotation=ptype=crashpad-handler --database=/home/zruknauf/.config/google-chrome/Crash Reports --url=https://clients2.google.com/cr/report --annotation=channel= --annotation=lsb-release=Astra Linux --annotation=plat=Linux --annotation=prod=Chrome_Linux --annotation=ver=125.0.6422.112 --initial-client-fd=4 --shared-client-connection
+zruknauf  9347  0.0  0.3 33920368 59184 ?      S    янв14   0:00 /opt/google/chrome/chrome --type=zygote --no-zygote-sandbox --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable
+zruknauf  9348  0.0  0.3 33920356 58872 ?      S    янв14   0:00 /opt/google/chrome/chrome --type=zygote --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable
+zruknauf  9350  0.0  0.1 33920384 18004 ?      S    янв14   0:11 /opt/google/chrome/chrome --type=zygote --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable
+zruknauf  9373 10.4  1.2 34437488 195024 ?     Sl   янв14 448:02 /opt/google/chrome/chrome --type=gpu-process --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --gpu-preferences=WAAAAAAAAAAgAAAEAAAAAAAAAAAAAAAAAABgAAEAAAA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAGAAAAAAAAAAYAAAAAAAAAAgAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --shared-files --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf  9374  0.4  0.7 33955184 124660 ?     Sl   янв14  19:48 /opt/google/chrome/chrome --type=utility --utility-sub-type=network.mojom.NetworkService --lang=ru --service-sandbox-type=none --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf  9375  0.0  0.3 33982572 61312 ?      Sl   янв14   0:57 /opt/google/chrome/chrome --type=utility --utility-sub-type=storage.mojom.StorageService --lang=ru --service-sandbox-type=utility --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf  9441  0.0  0.8 1186631496 139920 ?   Sl   янв14   0:19 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --extension-process --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=5 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=456068276643 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf  9453  0.0  0.6 1186626196 108936 ?   Sl   янв14   0:05 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --extension-process --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=6 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=456068343174 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf  9462  0.0  0.6 1186593412 98352 ?    Sl   янв14   0:04 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --extension-process --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=7 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=456068381801 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf  9622  0.0  0.0 143404 11404 ?        Sl   янв13   0:00 /usr/bin/fly-thumbnails-service
+zruknauf 10502  0.2  0.4 34181500 79600 ?      Sl   янв14  11:47 /opt/google/chrome/chrome --type=utility --utility-sub-type=audio.mojom.AudioService --lang=ru --service-sandbox-type=none --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 14453  0.2  0.5 33942928 93764 ?      Sl   02:51   1:59 /opt/yandex/browser/yandex_browser --type=utility --utility-sub-type=network.mojom.NetworkService --lang=ru --service-sandbox-type=none --user-id=f2a85c41-60a2-4ffd-9534-66f4e853ecf2 --brand-id=yandex --partner-id=astra-os --enable-crashpad --crashpad-handler-pid=6163 --enable-crash-reporter=e3174112-ea3c-41b5-829c-d8b8ddfeef17,stable --change-stack-guard-on-fork=enable --process-name=Network Service --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,13926903880690957570,3440278612042883123,131072 --enable-features=EnableUpdatePolicy --disable-features=Education,FastSignup,WebGalleryRotation,WelcomeExperiments --enable-crashpad
+zruknauf 14565  0.0  0.0  21712  7760 ?        S    янв14   0:05 ssh -x -a -oClearAllForwardings=yes -oServerAliveInterval=15 -oServerAliveCountMax=3 -oNumberOfPasswordPrompts=1 -2 zrux1knauf@rf00srvdbc001r1 -s sftp
+zruknauf 14566  0.0  0.0  13388  5744 ?        S    янв14   0:05 /usr/bin/sss_ssh_knownhostsproxy -p 22 rf00srvdbc001r1
+zruknauf 14574  0.0  0.0 155260  4592 ?        Sl   янв14   0:00 /usr/lib/dconf/dconf-service
+zruknauf 14599  0.1  0.6 1365416 101940 ?      Sl   янв14   5:35 /home/zruknauf/doublecmd/doublecmd
+zruknauf 15154  0.0  0.4 604260 68040 ?        Ssl  янв14   1:10 fly-term
+zruknauf 15157  0.0  0.0  16224  4012 pts/0    Ss   янв14   0:00 /bin/bash
+zruknauf 15408  0.0  0.0 1043428 5408 ?        SLsl янв14   0:03 /usr/bin/smbnetfs /run/user/878200015/fly-fm-vfs/smb -o big_writes,smb_tree_scan_period=536870912,show_hidden_hosts=true,smb_query_browsers=false
+zruknauf 15804  0.0  0.3 42477228 59820 ?      Sl   13:42   0:01 /opt/yandex/browser/yandex_browser --type=renderer --user-id=f2a85c41-60a2-4ffd-9534-66f4e853ecf2 --brand-id=yandex --partner-id=astra-os --enable-crashpad --crashpad-handler-pid=6163 --enable-crash-reporter=e3174112-ea3c-41b5-829c-d8b8ddfeef17,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --display-capture-permissions-policy-allowed --enable-instaserp --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=83 --launch-time-ticks=702106657993 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,13926903880690957570,3440278612042883123,131072 --enable-features=EnableUpdatePolicy --disable-features=Education,FastSignup,WebGalleryRotation,WelcomeExperiments
+root     16723  0.3  0.0      0     0 ?        I<   13:49   0:30 [kworker/u17:4-i915_flip]
+root     16893  0.0  0.0      0     0 ?        I<   13:51   0:00 [kworker/0:0H]
+zruknauf 18354  0.6  0.3 614440 49656 ?        Sl   янв09  75:42 /usr/bin/python3 /usr/bin/blueman-manager
+root     19113  0.2  0.0      0     0 ?        I<   14:11   0:20 [kworker/u17:2-rb_allocator]
+root     20216  0.0  0.2 1480788 42428 ?       Ssl  янв16   2:13 /usr/sbin/syslog-ng -F --no-caps
+root     21072  0.0  0.0      0     0 ?        I    14:27   0:03 [kworker/2:1-cgroup_destroy]
+zruknauf 22306  0.0  1.3 1186681604 217060 ?   Sl   10:48   0:13 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3145 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=691707633366 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 22706  0.0  0.0  17004  4632 pts/1    Ss+  10:53   0:00 /bin/bash --rcfile /home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/plugins/terminal/shell-integrations/bash/bash-integration.bash -i
+zruknauf 22880  0.0  1.2 1188285340 192644 ?   Sl   10:53   0:05 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3153 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=692007622445 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 23033  0.0  0.5 1188231808 92796 ?    Sl   янв14   2:38 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --extension-process --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=167 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=463486280132 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 23128  0.4  1.2 1186680760 197904 ?   Sl   14:45   0:28 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3516 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=705891728385 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 23153  0.0  0.0 639612 10560 ?        Sl   янв10   0:00 /usr/lib/gvfs/gvfs-udisks2-volume-monitor
+zruknauf 23261  0.0  0.3 268756 56200 ?        S    10:55   0:00 /home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib/jcef_helper --type=zygote --no-zygote-sandbox --disable-in-process-stack-traces --force-device-scale-factor=1.0 --locales-dir-path=/home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib/locales --log-severity=disable --resources-dir-path=/home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib --lang=en-US --user-data-dir=/home/zruknauf/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --log-file=/home/zruknauf/jcef_7018.log
+zruknauf 23262  0.0  0.3 268748 55288 ?        S    10:55   0:00 /home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib/jcef_helper --type=zygote --disable-in-process-stack-traces --force-device-scale-factor=1.0 --locales-dir-path=/home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib/locales --log-severity=disable --resources-dir-path=/home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib --lang=en-US --user-data-dir=/home/zruknauf/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --log-file=/home/zruknauf/jcef_7018.log
+zruknauf 23264  0.0  0.0 268772 15512 ?        S    10:55   0:00 /home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib/jcef_helper --type=zygote --disable-in-process-stack-traces --force-device-scale-factor=1.0 --locales-dir-path=/home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib/locales --log-severity=disable --resources-dir-path=/home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib --lang=en-US --user-data-dir=/home/zruknauf/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --log-file=/home/zruknauf/jcef_7018.log
+zruknauf 23282  0.0  0.8 1235280 132964 ?      Sl   10:55   0:07 /home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib/jcef_helper --type=gpu-process --locales-dir-path=/home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib/locales --log-severity=disable --resources-dir-path=/home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib --lang=en-US --user-data-dir=/home/zruknauf/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --gpu-preferences=WAAAAAAAAAAgAAAEAAAAAAAAAAAAAAAAAABgAAAAAAA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAGAAAAAAAAAAYAAAAAAAAAAgAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --disable-in-process-stack-traces --log-file=/home/zruknauf/jcef_7018.log --shared-files --field-trial-handle=0,i,13489673109125508394,4566822089969253369,262144 --disable-features=SpareRendererForSitePerProcess --variations-seed-version
+zruknauf 23283  0.0  0.2 564328 36344 ?        Sl   10:55   0:00 /home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib/jcef_helper --type=utility --utility-sub-type=storage.mojom.StorageService --lang=ru --service-sandbox-type=utility --locales-dir-path=/home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib/locales --log-severity=disable --resources-dir-path=/home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib --lang=en-US --user-data-dir=/home/zruknauf/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --disable-in-process-stack-traces --log-file=/home/zruknauf/jcef_7018.log --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,13489673109125508394,4566822089969253369,262144 --disable-features=SpareRendererForSitePerProcess --variations-seed-version
+zruknauf 23288  0.0  0.4 932988 72072 ?        Sl   10:55   0:00 /home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib/jcef_helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=ru --service-sandbox-type=none --locales-dir-path=/home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib/locales --log-severity=disable --resources-dir-path=/home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib --lang=en-US --user-data-dir=/home/zruknauf/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --disable-in-process-stack-traces --log-file=/home/zruknauf/jcef_7018.log --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,13489673109125508394,4566822089969253369,262144 --disable-features=SpareRendererForSitePerProcess --variations-seed-version
+zruknauf 23331  0.0  0.2 295496 35144 ?        Sl   янв14   0:19 /usr/bin/fly-fops-service
+zruknauf 23473  0.0  0.0   6588  3048 ?        Ss   10:58   0:00 bash /usr/bin/remmina-file-wrapper
+zruknauf 23476  0.2  0.6 974840 103476 ?       SLl  10:58   0:47 remmina
+zruknauf 23646  0.2  1.1 1186645568 181308 ?   Sl   14:48   0:12 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3525 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=706107749412 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 23816  0.2  1.0 1186630636 168924 ?   Sl   14:50   0:17 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3526 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=706203376046 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 24367  0.0  0.6 49918304 107380 ?     Sl   14:55   0:02 /home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib/jcef_helper --type=renderer --locales-dir-path=/home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib/locales --log-severity=disable --resources-dir-path=/home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/jbr/lib --user-data-dir=/home/zruknauf/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --disable-in-process-stack-traces --autoplay-policy=no-user-gesture-required --force-device-scale-factor=1.0 --log-file=/home/zruknauf/jcef_7018.log --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=8 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=706481471101 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,13489673109125508394,4566822089969253369,262144 --disable-features=SpareRendererForSitePerProcess --variations-seed-version
+zruknauf 24514  0.1  1.2 1186637852 192336 ?   Sl   14:55   0:10 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3539 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=706531277275 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 24557  0.0  0.9 1186630956 159376 ?   Sl   14:55   0:03 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3540 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=706537952426 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 24588  0.0  1.0 1186629868 161996 ?   Sl   14:56   0:03 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3542 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=706549952538 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 24645  0.3  1.1 1186638288 182144 ?   Sl   14:56   0:21 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3543 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=706570160546 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 26058  0.0  0.0 311784  7348 ?        Sl   янв14   0:00 /usr/lib/gvfs/gvfsd-trash --spawner :1.24 /org/gtk/gvfs/exec_spaw/0
+zruknauf 26493  0.0  0.2 268707776 39972 ?     Sl   янв10   0:22 /usr/lib/x86_64-linux-gnu/libexec/fly-baloorunner
+zruknauf 27685  0.2  1.2 1186631676 193368 ?   Sl   15:22   0:10 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3585 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=708113264018 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 27712  0.3  1.7 1186629836 283844 ?   Sl   15:22   0:14 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3586 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=708122096557 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+root     28089  0.0  0.0      0     0 ?        I    15:25   0:01 [kworker/1:2-events]
+zruknauf 28396  0.4  1.2 1186638704 206856 ?   Sl   15:28   0:18 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3605 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=708512939151 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 28408  0.0  1.0 1186630468 164108 ?   Sl   15:28   0:03 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3606 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=708513046205 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 28509  0.2  1.2 1186633372 196264 ?   Sl   15:29   0:08 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3608 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=708544322858 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 28743  0.3  0.1 334700 31904 ?        Sl   11:49   1:00 /home/zruknauf/PycharmProjects/python_advanced/.venv/bin/python /home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/plugins/python-ce/helpers/pydev/pydevconsole.py --mode=client --host=127.0.0.1 --port=36457
+root     30228  0.1  0.0      0     0 ?        I    15:45   0:04 [kworker/u16:1-i915]
+zruknauf 30509  0.1  0.8 1186627120 140684 ?   Sl   15:48   0:03 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3619 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=709707634152 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 30663  0.0  0.7 1186626580 127884 ?   Sl   15:50   0:02 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3620 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=709802446280 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 30679  0.2  0.9 1186626584 149788 ?   Sl   15:50   0:05 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3621 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=709803385865 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 30697  0.0  0.8 1186626516 128112 ?   Sl   15:50   0:01 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3622 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=709803905219 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 30729  0.0  0.7 1186626516 127620 ?   Sl   15:50   0:01 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3623 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=709804983430 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 30738  0.0  0.8 1186627388 134132 ?   Sl   15:50   0:01 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=9339 --enable-crash-reporter=, --change-stack-guard-on-fork=enable --lang=ru --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=3624 --time-ticks-at-unix-epoch=-1736408420102537 --launch-time-ticks=709805107266 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,2872379902426684720,17612773986701401758,262144 --variations-seed-version=20250113-180118.677000
+zruknauf 30919  4.5  0.3 595112 57132 ?        Ssl  янв16  83:12 pavucontrol
+root     31079  0.0  0.0      0     0 ?        I    15:53   0:00 [kworker/3:1-events]
+root     31189  0.0  0.0      0     0 ?        I    15:54   0:01 [kworker/0:2-events]
+zruknauf 31237  0.3  0.1 186636 30832 ?        Sl   15:55   0:07 /home/zruknauf/PycharmProjects/prp/.venv/bin/python /home/zruknauf/.local/share/JetBrains/Toolbox/apps/pycharm-community/plugins/python-ce/helpers/pydev/pydevconsole.py --mode=client --host=127.0.0.1 --port=41069
+root     31889  0.0  0.0      0     0 ?        I    16:01   0:00 [kworker/4:2-events]
+root     31971  0.0  0.0      0     0 ?        I    16:02   0:00 [kworker/7:5-mm_percpu_wq]
+root     32142  0.0  0.0      0     0 ?        I    16:02   0:00 [kworker/6:5-mm_percpu_wq]
+root     32155  0.0  0.0      0     0 ?        I    16:02   0:00 [kworker/0:0-mm_percpu_wq]
+root     32282  0.1  0.0      0     0 ?        I    16:03   0:03 [kworker/u16:3-i915]
+zruknauf 32328  7.8  2.6 3761504 426492 ?      Sl   янв10 811:24 /home/zruknauf/Telegram/Telegram
+root     32399  0.0  0.0      0     0 ?        I<   16:04   0:00 [kworker/u17:0-i915_flip]

@@ -1,0 +1,1 @@
+echo "killing mega from mega_kill.sh"

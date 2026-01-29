@@ -1,0 +1,63 @@
+Host Name:                 DESKTOP-UJ2L9K0
+OS Name:                   Microsoft Windows 10 Pro
+OS Version:                10.0.19045 N/A Build 19045
+OS Manufacturer:           Microsoft Corporation
+OS Configuration:          Standalone Workstation
+OS Build Type:             Multiprocessor Free
+Registered Owner:          Admin
+Registered Organization:   
+Product ID:                00330-50908-68937-AAOEM
+Original Install Date:     05.08.2024, 7:47:18
+System Boot Time:          28.03.2025, 12:52:05
+System Manufacturer:       LENOVO
+System Model:              20JNS01Y0A
+System Type:               x64-based PC
+Processor(s):              1 Processor(s) Installed.
+                           [01]: Intel64 Family 6 Model 78 Stepping 3 GenuineIntel ~2396 Mhz
+BIOS Version:              LENOVO N1QETA2W (1.77 ), 26.02.2024
+Windows Directory:         C:\Windows
+System Directory:          C:\Windows\system32
+Boot Device:               \Device\HarddiskVolume1
+System Locale:             ru;Russian
+Input Locale:              en-us;English (United States)
+Time Zone:                 (UTC+03:00) Moscow, St. Petersburg
+Total Physical Memory:     7я835 MB
+Available Physical Memory: 4я308 MB
+Virtual Memory: Max Size:  9я051 MB
+Virtual Memory: Available: 5я844 MB
+Virtual Memory: In Use:    3я207 MB
+Page File Location(s):     C:\pagefile.sys
+Domain:                    WORKGROUP
+Logon Server:              \\DESKTOP-UJ2L9K0
+Hotfix(s):                 13 Hotfix(s) Installed.
+                           [01]: KB5049621
+                           [02]: KB5039884
+                           [03]: KB5011048
+                           [04]: KB5015684
+                           [05]: KB5020683
+                           [06]: KB5033052
+                           [07]: KB5049981
+                           [08]: KB5014032
+                           [09]: KB5025315
+                           [10]: KB5039336
+                           [11]: KB5043130
+                           [12]: KB5046823
+                           [13]: KB5050388
+Network Card(s):           3 NIC(s) Installed.
+                           [01]: Intel(R) Dual Band Wireless-AC 8260
+                                 Connection Name: WiFi
+                                 DHCP Enabled:    Yes
+                                 DHCP Server:     192.168.1.1
+                                 IP address(es)
+                                 [01]: 192.168.1.140
+                                 [02]: fe80::8281:25b7:2b62:5ab0
+                           [02]: Intel(R) Ethernet Connection I219-LM
+                                 Connection Name: Ethernet
+                                 Status:          Media disconnected
+                           [03]: Bluetooth Device (Personal Area Network)
+                                 Connection Name: Bluetooth Network Connection
+                                 Status:          Media disconnected
+Hyper-V Requirements:      VM Monitor Mode Extensions: Yes
+                           Virtualization Enabled In Firmware: Yes
+                           Second Level Address Translation: Yes
+                           Data Execution Prevention Available: Yes

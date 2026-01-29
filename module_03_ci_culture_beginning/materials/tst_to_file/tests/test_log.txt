@@ -1,0 +1,2 @@
+test_justtest.PerformanceTest.test_million_appends 0.06078469400017639
+test_justtest.PerformanceTest.test_sum_of_numbers 0.010932295997918118

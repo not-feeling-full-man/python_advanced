@@ -1,0 +1,17 @@
+{
+    "cars": [
+        "Chevrolet",
+        "Renault",
+        "Ford",
+        "Lada"
+    ],
+    "cats": [
+        "корниш-рекс",
+        "русская голубая",
+        "шотландская вислоухая",
+        "мейн-кун",
+        "манчкин"
+    ],
+    "file_for_random_word": "war_and_peace.txt",
+    "page_visit_counter": 8
+}
